@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
       "severity": "critical",
       "headline": "Board reinstated Jensen Huang as CEO 11 days after his scandal-driven resignation, under White House pressure; SEC, DOJ and California probes continue",
-      "summary": "Huang resigned on Nov 12 over his relationship with an executive suspected of spying for China, then was reinstated on Nov 22 after White House input; the board's own investigation, an SEC probe reportedly examining Nvidia's accounting and disclosures, a California attorney general subpoena and DOJ scrutiny of chip exports continue. In a sworn closed-door House interview on Dec 1, lawmakers say Huang acknowledged that some Nvidia chips had been diverted to China and that the suspected spy had unmonitored access to his devices, though his prepared statement denied sharing sensitive information. He testifies publicly before the Senate Banking Committee on Dec 3.",
+      "summary": "Huang resigned on Nov 12 over his relationship with an executive suspected of spying for China, then was reinstated on Nov 22 after White House input; the board's own investigation, an SEC probe reportedly examining Nvidia's accounting and disclosures, a California attorney general subpoena and DOJ scrutiny of chip exports continue. In a sworn closed-door House interview on Dec 1, lawmakers say Huang acknowledged that some Nvidia chips had been diverted to China and that the suspected spy had unmonitored access to his devices, though his prepared statement denied sharing sensitive information. In his own Dec 2 interview, general counsel Tim Teter's account differed from Huang's in places (lawmakers say he disclosed that the suspected spy had asked Huang for a job at Nvidia), and Huang testifies publicly before the Senate Banking Committee on Dec 3.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-02",
+      "last_confirmed": "2026-12-03",
       "sources": [
+        {
+          "title": "ABC News: Lawmakers say testimony from Nvidia general counsel differed from Jensen Huang's",
+          "url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
+        },
         {
           "title": "CNBC: Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
           "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
@@ -20,10 +24,6 @@
         {
           "title": "Washington Post: Jensen Huang goes before Congress this week. Here's what lawmakers want to know.",
           "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/"
-        },
-        {
-          "title": "Reuters (via The Globe and Mail): U.S. Justice Department cleared Huang of national-security risk after probing its customers, sources say",
-          "url": "https://www.theglobeandmail.com/business/article-us-justice-department-did-not-open-probe-into-jensen-huang-nvidia/"
         }
       ]
     },
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-02",
+      "last_confirmed": "2026-12-03",
       "sources": [
         {
           "title": "Blaize Holdings 8-K: Non-reliance on previously issued financial statements (Nov 23, 2026)",
