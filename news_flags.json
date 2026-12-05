@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
       "severity": "critical",
-      "headline": "Board reinstated Jensen Huang as CEO 11 days after his scandal-driven resignation, under White House pressure; SEC, DOJ and California probes continue",
-      "summary": "Huang resigned on Nov 12 over his relationship with an executive suspected of spying for China, then was reinstated on Nov 22 after White House input; the board's own investigation, an SEC probe reportedly examining Nvidia's accounting and disclosures, a California attorney general subpoena and DOJ scrutiny of chip exports continue. In sworn House interviews on Dec 1-2, lawmakers say Huang acknowledged chips had been diverted to China and that the suspected spy had unmonitored access to his devices, and that the general counsel's account differed from his in places. At a public Senate Banking hearing on Dec 3 Huang said he now believes Nvidia chips were smuggled to China but denied sharing confidential information, and senators from both parties questioned whether his earlier statements about Megaspeed were accurate.",
+      "headline": "Nvidia missed its 10-Q deadline citing material weaknesses and a failed 'tone at the top' as probes of reinstated CEO Huang widen",
+      "summary": "Huang resigned on Nov 12 over his relationship with an executive suspected of spying for China and was reinstated on Nov 22 after White House input; the board's investigation, an SEC probe reportedly examining Nvidia's accounting and disclosures, a California AG subpoena and DOJ scrutiny of chip exports continue. On Dec 4 Nvidia filed a notice of late filing for its quarterly report, citing material weaknesses in internal controls, saying senior management failed to set an appropriate tone at the top, widening its probe to former EVP Ajay Puri and re-evaluating certain controlled-product shipments. In sworn House interviews and a Dec 3 Senate hearing, Huang acknowledged Nvidia chips were smuggled to China while denying he shared confidential information.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-04",
+      "last_confirmed": "2026-12-05",
       "sources": [
+        {
+          "title": "Nvidia Form NT 10-Q (notice of late filing, Dec 2026)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "title": "AP (via PBS): Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+          "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+        },
+        {
+          "title": "TechCrunch: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
         {
           "title": "Washington Post: Nvidia CEO shifts his tone on chip smuggling in tough Senate hearing",
           "url": "https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/"
-        },
-        {
-          "title": "ABC News: Lawmakers say testimony from Nvidia general counsel differed from Jensen Huang's",
-          "url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889"
-        },
-        {
-          "title": "CNBC: Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        },
-        {
-          "title": "CNBC: Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
         }
       ]
     },
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-04",
+      "last_confirmed": "2026-12-05",
       "sources": [
         {
           "title": "Blaize Holdings 8-K: Non-reliance on previously issued financial statements (Nov 23, 2026)",
@@ -42,6 +42,24 @@
         {
           "title": "Blaize Holdings 8-K (Oct 2026) disclosing DOJ subpoenas",
           "url": "https://www.sec.gov/Archives/edgar/data/0001871638/000187163826000063/blz-20261005.htm"
+        }
+      ]
+    },
+    "FRHC": {
+      "company": "Freedom Holding Corp.",
+      "severity": "critical",
+      "headline": "SEC charges Freedom Holding and CEO Timur Turlov with fraud over nearly $4B owed to brokerage customers",
+      "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them.",
+      "first_seen": "2026-12-04",
+      "last_confirmed": "2026-12-05",
+      "sources": [
+        {
+          "title": "US SEC charges Kazakhstan's Freedom Holding, CEO Turlov with fraud",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-sec-charges-kazakhstans-freedom-173620726.html"
+        },
+        {
+          "title": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html"
         }
       ]
     }
