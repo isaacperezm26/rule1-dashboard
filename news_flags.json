@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
@@ -7,8 +7,12 @@
       "headline": "Nvidia missed its 10-Q deadline citing material weaknesses and a failed 'tone at the top' as probes of reinstated CEO Huang widen",
       "summary": "Huang resigned on Nov 12 over his relationship with an executive suspected of spying for China and was reinstated on Nov 22 after White House input; the board's investigation, an SEC probe reportedly examining Nvidia's accounting and disclosures, and a California AG subpoena continue, though Attorney General Blanche said on Dec 6 the DOJ has no evidence Huang or Nvidia committed a crime. On Dec 4 Nvidia filed a notice of late filing for its quarterly report, citing material weaknesses in internal controls, saying senior management failed to set an appropriate tone at the top, that hotline reports about a former executive were not escalated, and that prior conclusions on its controls (and the auditor's report on them) should no longer be relied upon; it widened its probe to former EVP Ajay Puri, is re-evaluating some controlled-product shipments, and expects to file the 10-Q within the extension. In sworn House interviews and a Dec 3 Senate hearing, Huang acknowledged Nvidia chips were smuggled to China while denying he shared confidential information.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-07",
+      "last_confirmed": "2026-12-08",
       "sources": [
+        {
+          "title": "CNBC: Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        },
         {
           "title": "NBC News: Attorney general says he's seen no evidence Nvidia CEO Jensen Huang broke the law",
           "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080"
@@ -20,10 +24,6 @@
         {
           "title": "AP (via PBS): Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
           "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
-        },
-        {
-          "title": "TechCrunch: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         }
       ]
     },
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-07",
+      "last_confirmed": "2026-12-08",
       "sources": [
         {
           "title": "Blaize Holdings 8-K: Non-reliance on previously issued financial statements (Nov 23, 2026)",
@@ -51,7 +51,7 @@
       "headline": "SEC charges Freedom Holding and CEO Timur Turlov with fraud over nearly $4B owed to brokerage customers",
       "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them.",
       "first_seen": "2026-12-04",
-      "last_confirmed": "2026-12-07",
+      "last_confirmed": "2026-12-08",
       "sources": [
         {
           "title": "SEC litigation release: Freedom Holding Corp. and Timur Turlov",
