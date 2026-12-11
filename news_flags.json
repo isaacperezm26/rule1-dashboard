@@ -1,14 +1,18 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
       "severity": "critical",
-      "headline": "Nvidia filed its delayed 10-Q disclosing material weaknesses tied to the board probe of reinstated CEO Huang; SEC and other probes continue",
-      "summary": "Huang resigned Nov 12 and was reinstated Nov 22 after White House input; the board investigation of his relationship with a former Megaspeed executive, possible export-control violations and his relationships with employees continues, alongside SEC and state inquiries, though AG Blanche said Dec 6 the DOJ has found no evidence of a crime. After missing its Dec 4 deadline, Nvidia filed its Q3 10-Q within the extension, disclosing material weaknesses in internal control linked to the investigation and to senior management's failure to report relationships (prior conclusions on its controls and the auditor's report on them are no longer to be relied upon), while stating they did not cause a misstatement of previously issued financial statements. Huang acknowledged chips were smuggled to China but denied sharing confidential information.",
+      "headline": "Nvidia's delayed 10-Q confirms SEC, DOJ, Commerce and state probes, material control weaknesses and possible material export fines; reinstated CEO Huang's pay cut to $1",
+      "summary": "Huang resigned Nov 12 over his relationship with a former Megaspeed executive and was reinstated Nov 22; the board investigation continues, and Nvidia's Q3 10-Q (filed within the extension) discloses inquiries by the SEC, the Justice and Commerce departments and multiple state authorities, though AG Blanche said Dec 6 the DOJ has found no evidence of a crime. The 10-Q reports material weaknesses in internal control tied to the investigation and senior management's failure to report relationships (prior control conclusions and the auditor's report on them are no longer to be relied upon), says potential export-control fines over Taiwan shipments to one customer are reasonably possible and could be material, and discloses that Huang cut his salary to $1 and forfeited unvested equity, while stating past financial statements were not misstated. After a classified House Intelligence Committee hearing on Dec 10, lawmakers of both parties criticized Huang's testimony.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-10",
+      "last_confirmed": "2026-12-11",
       "sources": [
+        {
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
         {
           "title": "NVIDIA Form 10-Q for quarter ended Oct 25, 2026",
           "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
@@ -20,10 +24,6 @@
         {
           "title": "NBC News: Attorney general says he's seen no evidence Nvidia CEO Jensen Huang broke the law",
           "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080"
-        },
-        {
-          "title": "Nvidia Form NT 10-Q (notice of late filing, Dec 2026)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
         }
       ]
     },
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice, and co-founder CEO Dinakar Munagala stepped down as CEO on Dec 1 and resigned from the company and board on Dec 3; CFO Martín Costas was named interim CEO while a search for a permanent CEO runs.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-10",
+      "last_confirmed": "2026-12-11",
       "sources": [
         {
           "title": "Blaize 8-K: Martín Costas appointed interim CEO; Dinakar Munagala departs",
@@ -55,7 +55,7 @@
       "headline": "SEC charges Freedom Holding and CEO Timur Turlov with fraud over nearly $4B owed to brokerage customers",
       "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them.",
       "first_seen": "2026-12-04",
-      "last_confirmed": "2026-12-10",
+      "last_confirmed": "2026-12-11",
       "sources": [
         {
           "title": "SEC litigation release: Freedom Holding Corp. and Timur Turlov",
