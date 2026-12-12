@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
@@ -7,19 +7,19 @@
       "headline": "Nvidia's delayed 10-Q confirms SEC, DOJ, Commerce and state probes, material control weaknesses and possible material export fines; reinstated CEO Huang's pay cut to $1",
       "summary": "Huang resigned Nov 12 over his relationship with a former Megaspeed executive and was reinstated Nov 22; the board investigation continues, and Nvidia's Q3 10-Q (filed within the extension) discloses inquiries by the SEC, the Justice and Commerce departments and multiple state authorities, though AG Blanche said Dec 6 the DOJ has found no evidence of a crime. The 10-Q reports material weaknesses in internal control tied to the investigation and senior management's failure to report relationships (prior control conclusions and the auditor's report on them are no longer to be relied upon), says potential export-control fines over Taiwan shipments to one customer are reasonably possible and could be material, and discloses that Huang cut his salary to $1 and forfeited unvested equity, while stating past financial statements were not misstated. After a classified House Intelligence Committee hearing on Dec 10, Republican committee members criticized Huang's testimony.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-12",
       "sources": [
         {
           "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
           "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
         },
         {
-          "title": "NVIDIA Form 10-Q for quarter ended Oct 25, 2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+          "title": "Nvidia 10-Q details probes as Jensen Huang faces hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
         },
         {
-          "title": "CNBC: Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+          "title": "NVIDIA Form 10-Q for quarter ended Oct 25, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
         },
         {
           "title": "NBC News: Attorney general says he's seen no evidence Nvidia CEO Jensen Huang broke the law",
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice, and co-founder CEO Dinakar Munagala stepped down as CEO on Dec 1 and resigned from the company and board on Dec 3; CFO Martín Costas was named interim CEO while a search for a permanent CEO runs.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-12",
       "sources": [
         {
           "title": "Blaize 8-K: Martín Costas appointed interim CEO; Dinakar Munagala departs",
@@ -53,10 +53,14 @@
       "company": "Freedom Holding Corp.",
       "severity": "critical",
       "headline": "SEC charges Freedom Holding and CEO Timur Turlov with fraud over nearly $4B owed to brokerage customers",
-      "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them.",
+      "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them, though Turlov has said he sees a good chance of settling with the SEC.",
       "first_seen": "2026-12-04",
-      "last_confirmed": "2026-12-11",
+      "last_confirmed": "2026-12-12",
       "sources": [
+        {
+          "title": "Freedom Holding CEO Sees 'Good Chance' of Settling With SEC (Bloomberg)",
+          "url": "https://news.bgov.com/securities-law/freedom-holding-ceo-sees-good-chance-of-settling-with-sec"
+        },
         {
           "title": "SEC litigation release: Freedom Holding Corp. and Timur Turlov",
           "url": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699"
@@ -68,10 +72,6 @@
         {
           "title": "US SEC charges Kazakhstan's Freedom Holding, CEO Turlov with fraud",
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-sec-charges-kazakhstans-freedom-173620726.html"
-        },
-        {
-          "title": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html"
         }
       ]
     }
