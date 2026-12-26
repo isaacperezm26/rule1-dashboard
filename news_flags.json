@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "flags": {
     "NVDA": {
       "company": "NVIDIA",
@@ -7,7 +7,7 @@
       "headline": "Nvidia's delayed 10-Q confirms SEC, DOJ, Commerce and state probes, material control weaknesses and possible material export fines; reinstated CEO Huang's pay cut to $1",
       "summary": "Huang resigned Nov 12 over his relationship with a former Megaspeed executive and was reinstated Nov 22 after what Nvidia has since described to Congress as a White House pressure campaign; the board investigation continues, and Nvidia's Q3 10-Q (filed within the extension) discloses inquiries by the SEC, the Justice and Commerce departments and multiple state authorities (the New York attorney general has opened a civil probe of Nvidia over Huang's conduct, AP reported Dec 16), though AG Blanche said Dec 6 the DOJ has found no evidence of a crime. The 10-Q reports material weaknesses in internal control tied to the investigation and senior management's failure to report relationships (prior control conclusions and the auditor's report on them are no longer to be relied upon), says potential export-control fines over Taiwan shipments to one customer are reasonably possible and could be material, and discloses that Huang cut his salary to $1 and forfeited unvested equity, while stating past financial statements were not misstated. After a classified House Intelligence Committee hearing on Dec 10, Republican committee members criticized Huang's testimony, and CNBC reported (citing sources) that he disclosed relationships with at least two more foreign women and that the probes are likely to run into 2027; in a Dec 21 year-end memo Huang apologized to staff ('I let you down') and said Nvidia is hiring a chief compliance officer, and the board has set up a compliance committee.",
       "first_seen": "2026-11-08",
-      "last_confirmed": "2026-12-25",
+      "last_confirmed": "2026-12-26",
       "sources": [
         {
           "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know (Bloomberg)",
@@ -33,7 +33,7 @@
       "headline": "Blaize to restate FY2025 and several quarters over misstated China revenue amid DOJ and SEC subpoenas",
       "summary": "Blaize's audit committee concluded on Nov 23 that its FY2025 financial statements and several quarterly reports should no longer be relied upon, citing misstated revenue mainly from customers in China. The company, certain employees and board members have received DOJ and SEC subpoenas, and a board special committee is running an internal investigation; the size of the adjustment and the restatement timing are not yet known. The company also said it would miss the extended deadline for its Q3 2026 10-Q and has received a Nasdaq minimum-bid-price deficiency notice, and co-founder CEO Dinakar Munagala stepped down as CEO on Dec 1 and resigned from the company and board on Dec 3; CFO Martín Costas was named interim CEO while a search for a permanent CEO runs.",
       "first_seen": "2026-11-25",
-      "last_confirmed": "2026-12-25",
+      "last_confirmed": "2026-12-26",
       "sources": [
         {
           "title": "Blaize 8-K: Martín Costas appointed interim CEO; Dinakar Munagala departs",
@@ -55,7 +55,7 @@
       "headline": "SEC charges Freedom Holding and CEO Timur Turlov with fraud over nearly $4B owed to brokerage customers",
       "summary": "On Dec 4 the SEC sued Freedom Holding and its CEO Timur Turlov in federal court in Manhattan, alleging the company misled investors about its access to U.S. shares and kept a customer obligation that grew to nearly $4 billion off its books; Turlov is also accused of misleading the company's auditors. The SEC seeks penalties and an officer-and-director bar for Turlov; the company denies the allegations and says it will contest them, though Turlov has said he sees a good chance of settling with the SEC.",
       "first_seen": "2026-12-04",
-      "last_confirmed": "2026-12-25",
+      "last_confirmed": "2026-12-26",
       "sources": [
         {
           "title": "Freedom Holding CEO Sees 'Good Chance' of Settling With SEC (Bloomberg)",
@@ -77,27 +77,27 @@
     },
     "DAVA": {
       "company": "Endava plc",
-      "severity": "critical",
-      "headline": "Endava replaced its CEO and CFO and will restate fiscal 2026 revenue after an audit committee probe found deals lacking economic substance",
-      "summary": "An audit committee investigation prompted by the outside auditor found that some fiscal 2026 agreements with counterparties that were both customers and suppliers lacked economic substance, and management found separate revenue recognition errors; Endava expects to restate fiscal 2026 revenue by roughly 2%-4% of fiscal 2025 revenue and to report material weaknesses. The CFO resigned effective Oct 25 and the CEO's retirement was brought forward, with interim replacements named. Endava missed its Nov 2 deadline for the fiscal 2026 annual report (20-F), received an NYSE late-filing notice, and is in talks with its lenders.",
+      "severity": "major",
+      "headline": "Endava concluded its audit committee probe, which found fiscal 2026 deals lacking economic substance; restatement substantially complete after CEO/CFO exits",
+      "summary": "An audit committee investigation, prompted by the outside auditor and concluded on Dec 22, found that some fiscal 2026 agreements with counterparties that were both customers and suppliers lacked economic substance or were priced as a single arrangement; with separate revenue recognition errors, Endava is restating fiscal 2026 quarterly results (about 2%-4% of fiscal 2025 revenue) and says the restatement is substantially complete. The CFO was placed on leave in September and resigned in October, and the CEO's retirement was brought forward, with interim replacements named; Endava expects to report material weaknesses. It still has to file its late fiscal 2026 annual report (20-F) after an NYSE notice, but lenders agreed to extend its revolving credit facility to June 2028.",
       "first_seen": "2026-10-28",
-      "last_confirmed": "2026-12-25",
+      "last_confirmed": "2026-12-26",
       "sources": [
         {
-          "title": "Endava plc Form 6-K (Dec 2026)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001656081/000119312526468638/d147771dex991.htm"
+          "title": "Endava plc Form 6-K (Dec 22, 2026): investigation concluded, credit facility extension",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001656081/000119312526506141/d67726d6k.htm"
+        },
+        {
+          "title": "Endava Secures Lender Commitments to Extend Revolving Credit Facility and Provides Business Updates",
+          "url": "https://www.morningstar.com/news/business-wire/20261222243609/endava-secures-lender-commitments-to-extend-revolving-credit-facility-and-provides-business-updates"
+        },
+        {
+          "title": "Endava Places CFO on Leave Pending Accounting Investigation (Bloomberg Government)",
+          "url": "https://news.bgov.com/financial-accounting/endava-places-cfo-on-leave-pending-accounting-investigation"
         },
         {
           "title": "Endava receives notice from NYSE regarding delayed filing of annual report on Form 20-F",
           "url": "https://finviz.com/news/425560/endava-receives-notice-from-nyse-regarding-delayed-filing-of-annual-report-on-form-20-f"
-        },
-        {
-          "title": "Endava plc Form NT 20-F",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001656081/000119312526445406/d113637dnt20f.htm"
-        },
-        {
-          "title": "Endava provides update on audit committee investigation",
-          "url": "https://www.financialcontent.com/article/bizwire-2026-10-28-endava-provides-update-on-audit-committee-investigation"
         }
       ]
     },
@@ -107,7 +107,7 @@
       "headline": "EY declines to stay on as Hub Group's auditor, citing governance concerns after the board removed directors overseeing a restatement investigation",
       "summary": "Hub Group is restating its 2023-2025 financial statements amid an investigation into accounting matters, and in October it removed six directors, including the independent members overseeing the restatement investigation, and appointed four new ones. On Dec 17 EY told the audit committee it will not stand for reappointment for fiscal 2026, citing that removal and concerns about the company's governance and whether the new directors can show independence from management; Hub Group defends the new directors and has approved BDO as auditor, subject to acceptance. The company faces Nasdaq delisting risk over its late 2025 10-K and has asked for an exception through Feb 26, 2027.",
       "first_seen": "2026-12-22",
-      "last_confirmed": "2026-12-25",
+      "last_confirmed": "2026-12-26",
       "sources": [
         {
           "title": "Hub Group, Inc. Form 8-K (Dec 22, 2026): change in auditor",
@@ -120,6 +120,10 @@
         {
           "title": "Hub Group Stock Sinks to 52-Week Low - Here's Why (Benzinga)",
           "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64409578/hub-group-stock-sinks-to-52-week-low-heres-why"
+        },
+        {
+          "title": "Hub Group to Restate Earnings, Sees FY26 Rev. ~$3.65b-$3.95b (Bloomberg Law)",
+          "url": "https://news.bloomberglaw.com/securities-law/hub-group-to-restate-earnings-sees-fy26-rev-3-65b-3-95b"
         }
       ]
     }
